@@ -1,0 +1,14 @@
+{
+  "name": "liiv-one",
+  "version": "1.0.0",
+  "description": "Guides a 90-second Vagal Brake breathing reset, a 30-second Tune-up, and a short team reset with a five-word check-in.",
+  "author": {
+    "name": "John Sullivan",
+    "email": "john@liiv.one",
+    "url": "https://liiv.one"
+  },
+  "homepage": "https://liiv.one",
+  "repository": "https://github.com/Liiv-OOAR/liiv-one-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}
